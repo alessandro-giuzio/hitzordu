@@ -7,9 +7,9 @@
  * Requires at least: 6.5
  * Requires PHP:      8.2
  * Author:            Alessandro Giuzio
- * Author URI:        https://www.giuz.io/
- * License:           GPL-2.0+
- * License URI:       http://www.gnu.org/licenses/gpl-2.0.txt
+ * Author URI:        https://giuz.io/
+ * License:           GPL-2.0-or-later
+ * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       hitzordu
  * Domain Path:       /languages
  *
