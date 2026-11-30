@@ -2,11 +2,12 @@
   "name": "agencyga/hitzordu-core",
   "description": "Slot generation and booking rules for Hitzordu",
   "type": "library",
+  "license": "GPL-2.0-or-later",
   "require": {
     "php": ">=8.2"
   },
   "require-dev": {
-    "pestphp/pest": "^4.0"
+    "pestphp/pest": "^5.3"
   },
   "autoload": {
     "psr-4": {

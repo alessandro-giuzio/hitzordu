@@ -164,4 +164,4 @@ Planned:
 
 ## License
 
-GPL-2.0-or-later. See [`plugins/hitzordu/LICENSE.txt`](plugins/hitzordu/LICENSE.txt).
+Hitzordu is free software, licensed under the GNU General Public License v2.0 or later. See [LICENSE](LICENSE).
